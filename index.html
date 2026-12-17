@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="uz" data-lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paxlavonjon Abdujalilov</title>
+<meta name="claude:search" content="A cinematic cyberpunk developer portfolio on pure black with neon red and blue: a boot-up loader, a talking hologram assistant, and six projects shown as full-screen scroll-driven slides with auto-playing screens. Includes animated counters, a hover-reveal services list, a self-drawing process timeline, giant kinetic tech-word marquees and a rotating contact badge. Bilingual Uzbek and Russian.">
+<meta name="description" content="Paxlavonjon Abdujalilov — AI agentlar, ovozli yordamchilar, 3D saytlar, Bitrix24 va 1C integratsiyalari. Toshkent, masofaviy.">
+<meta name="theme-color" content="#030305">
+<meta property="og:title" content="Paxlavonjon Abdujalilov — AI agentlar va 3D saytlar">
+<meta property="og:description" content="Ovozli AI yordamchilar, Bitrix24 / 1C integratsiyalari va 3D effektli saytlar. Masofaviy ishlayman.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://abdujalilovpaxlavonjon-cmd.github.io/portfolio/">
+<meta property="og:image" content="https://abdujalilovpaxlavonjon-cmd.github.io/portfolio/img/jarvis-main.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://abdujalilovpaxlavonjon-cmd.github.io/portfolio/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='%23030305' stroke='%23ff1f4b' stroke-width='5'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='900' font-size='26' text-anchor='middle' fill='%23fff'%3EPA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Monoton&family=Orbitron:wght@500;700;900&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+:root{color-scheme:dark;--bg:#030305;--ink:#f2f4ff;--mute:#9298b8;--red:#ff1f4b;--red2:#ff5c7f;--blue:#1f6bff;--cyan:#22d3ff;--line:#1c1d2c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;z-index:50;pointer-events:none;background:repeating-linear-gradient(0deg,#ffffff06 0 1px,transparent 1px 3px)}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{margin:0;line-height:1.05}
+[data-lang=uz] [lang=ru],[data-lang=ru] [lang=uz]{display:none!important}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.band{position:relative;padding-block:clamp(56px,8vw,120px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto;position:relative}
+#glow{position:fixed;width:520px;height:520px;left:0;top:0;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,#ff1f4b22,#1f6bff14 45%,transparent 70%);transition:opacity .4s}
+
+/* neon helpers */
+.nr{color:#fff;text-shadow:0 0 4px #fff,0 0 12px var(--red),0 0 28px var(--red),0 0 60px var(--red),0 0 110px #ff1f4b88}
+.nb{color:#fff;text-shadow:0 0 4px #fff,0 0 12px var(--blue),0 0 28px var(--blue),0 0 60px var(--cyan),0 0 110px #1f6bff88}
+.flick{animation:flick 6s infinite}
+@keyframes flick{0%,18%,22%,25%,53%,57%,100%{opacity:1}20%,24%,55%{opacity:.35}}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:40;display:flex;align-items:center;gap:18px;padding:12px max(5vw,16px);background:linear-gradient(#030305f2,#030305b0);backdrop-filter:blur(12px);border-bottom:1px solid #ff1f4b33;box-shadow:0 1px 30px #ff1f4b22}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:900 14px Orbitron,sans-serif;letter-spacing:.12em;margin-right:auto}
+.logo b{width:34px;height:34px;display:grid;place-items:center;border:2px solid var(--red);border-radius:9px;color:#fff;font-size:13px;box-shadow:0 0 14px var(--red),inset 0 0 12px var(--red);text-shadow:0 0 8px var(--red)}
+nav .links{display:flex;gap:24px}
+nav .links a{text-decoration:none;color:var(--mute);font-weight:700;font-size:14px;transition:.2s}
+nav .links a:hover{color:#fff;text-shadow:0 0 10px var(--cyan)}
+.lng{display:flex;gap:2px;border:1px solid #1f6bff66;border-radius:10px;padding:3px;box-shadow:0 0 14px #1f6bff33}
+.lng button{background:none;border:0;border-radius:7px;padding:7px 12px;min-height:36px;font:800 12px Orbitron,sans-serif;color:var(--mute)}
+.lng button[aria-pressed=true]{background:var(--blue);color:#fff;box-shadow:0 0 16px var(--blue)}
+@media(max-width:820px){nav .links{display:none}}
+
+/* hero */
+.hero{min-height:100svh;display:grid;align-items:center;padding-top:120px;overflow:hidden;isolation:isolate}
+#grid{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center;width:100%}
+.boot{font:500 12px/1.9 Orbitron,sans-serif;letter-spacing:.16em;color:var(--cyan);text-shadow:0 0 8px var(--cyan)}
+.boot span{display:block;opacity:.55}
+.boot span:last-child{opacity:1;color:#fff}
+.boot i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#2bff9a;box-shadow:0 0 10px #2bff9a;margin-right:10px;vertical-align:1px}
+.hero h1{font-family:Monoton,Orbitron,sans-serif;font-weight:400;font-size:clamp(32px,4.5vw,68px);letter-spacing:.02em;margin:26px 0 22px;line-height:1.08}
+.hero h1 span{display:block}
+.hero h1 .nb{animation-delay:-3s}
+.role{font:700 clamp(15px,1.7vw,20px) Orbitron,sans-serif;letter-spacing:.06em;margin:0 0 16px}
+.role b{color:var(--red2)}
+.role i{font-style:normal;color:var(--cyan)}
+.hero p{font-size:clamp(16px,1.4vw,18px);color:#c3c8e4;max-width:33em;margin:0 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.btn{position:relative;display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 28px;border-radius:12px;font:800 15px Manrope,sans-serif;text-decoration:none;border:2px solid;transition:.25s;background:none}
+.btn.r{border-color:var(--red);color:#fff;background:#ff1f4b1a;box-shadow:0 0 18px #ff1f4b88,inset 0 0 18px #ff1f4b55;text-shadow:0 0 8px var(--red)}
+.btn.r:hover{background:var(--red);box-shadow:0 0 30px var(--red),0 0 70px #ff1f4b99}
+.btn.b{border-color:var(--cyan);color:#dff6ff;box-shadow:0 0 16px #22d3ff66,inset 0 0 16px #22d3ff33}
+.btn.b:hover{background:#22d3ff22;box-shadow:0 0 30px var(--cyan)}
+.nums{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.nums div{padding:12px 18px;border:1px solid var(--line);border-radius:12px;background:#08080ecc;font-size:13px;color:var(--mute)}
+.nums b{display:block;font:900 26px Orbitron,sans-serif;color:#fff}
+.nums div:nth-child(1) b{text-shadow:0 0 14px var(--red)}
+.nums div:nth-child(2) b{text-shadow:0 0 14px var(--cyan)}
+.nums div:nth-child(3) b{text-shadow:0 0 14px var(--blue)}
+
+/* portal */
+.portal{position:relative;aspect-ratio:1;width:min(100%,520px);margin-inline:auto}
+.ring{position:absolute;inset:0;border-radius:50%;padding:3px;background:conic-gradient(from var(--a),var(--red),#ff1f4b00 30%,var(--blue) 50%,#1f6bff00 80%,var(--red));-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:spin 6s linear infinite}
+.ring.r2{inset:7%;padding:2px;animation-duration:9s;animation-direction:reverse;opacity:.8}
+.ring.r3{inset:-5%;padding:1px;animation-duration:14s;opacity:.5}
+@keyframes spin{to{--a:360deg}}
+.halo{position:absolute;inset:4%;border-radius:50%;box-shadow:0 0 60px #ff1f4b55,0 0 120px #1f6bff44,inset 0 0 60px #1f6bff55}
+.face{position:absolute;inset:11%;border-radius:50%;overflow:hidden;background:#000}
+.face img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;transform:scale(1.45);transform-origin:50% 30%}
+@media(max-width:900px){.hero h1{font-size:clamp(32px,8.6vw,70px)}}
+.face::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,transparent 55%,#030305 100%)}
+.chip{position:absolute;z-index:2;padding:8px 13px;border-radius:10px;background:#05050acc;border:1px solid;font:700 11px Orbitron,sans-serif;letter-spacing:.08em;backdrop-filter:blur(6px);white-space:nowrap}
+.chip.c1{top:6%;left:-4%;border-color:var(--red);color:#ffc3cf;box-shadow:0 0 16px #ff1f4b88}
+.chip.c2{top:44%;right:-6%;border-color:var(--cyan);color:#c9f5ff;box-shadow:0 0 16px #22d3ff88}
+.chip.c3{bottom:6%;left:2%;border-color:var(--blue);color:#c8d8ff;box-shadow:0 0 16px #1f6bff88}
+@media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr)}.portal{width:min(86%,420px)}.chip.c1{left:0}.chip.c2{right:0}}
+
+/* tape */
+.tapes{position:relative;z-index:2;padding:26px 0;overflow:hidden}
+.tape{white-space:nowrap;padding:14px 0;font:900 clamp(16px,2.2vw,26px) Orbitron,sans-serif;letter-spacing:.06em}
+.tape div{display:inline-flex;gap:46px;padding-left:46px;animation:mv 40s linear infinite}
+.tape.t1{background:var(--red);color:#fff;transform:rotate(-1.6deg);box-shadow:0 0 40px #ff1f4baa}
+.tape.t2{background:#04040a;color:var(--cyan);border-block:2px solid var(--blue);transform:rotate(1.2deg);margin-top:-10px;box-shadow:0 0 40px #1f6bff88}
+.tape.t2 div{animation-direction:reverse}
+.tape.t2 span{text-shadow:0 0 10px var(--cyan)}
+@keyframes mv{to{transform:translateX(-50%)}}
+
+/* heads */
+.hd{display:grid;gap:14px;margin-bottom:clamp(32px,4vw,56px)}
+.hd small{font:700 13px Orbitron,sans-serif;letter-spacing:.2em;color:var(--cyan)}
+.hd h2{font:900 clamp(34px,5.4vw,70px) Orbitron,sans-serif;text-transform:none}
+.hd p{color:var(--mute);max-width:36em;margin:0}
+
+/* ===== SHOWREEL (works as cinematic slides) ===== */
+.reel{position:relative;padding:0}
+.reel-intro{padding:clamp(70px,9vw,130px) max(5vw,16px) 30px}
+.stage{position:relative}
+.slide{position:relative;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,4vw,64px);align-items:center;padding:60px max(5vw,16px);overflow:hidden;isolation:isolate}
+.slide::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(60% 80% at 85% 50%,var(--tint) ,transparent 70%),radial-gradient(40% 60% at 0% 100%,#ffffff08,transparent 70%),#040407}
+.slide:nth-child(odd){--tint:#ff1f4b2e;--acc:var(--red);--acc2:var(--red2)}
+.slide:nth-child(even){--tint:#1f6bff33;--acc:var(--cyan);--acc2:var(--cyan)}
+.bignum{position:absolute;z-index:-1;left:-1vw;bottom:-6vw;font:900 clamp(180px,30vw,460px)/.8 Orbitron,sans-serif;color:transparent;-webkit-text-stroke:2px var(--acc);opacity:.13;pointer-events:none;letter-spacing:-.04em}
+.s-txt{display:grid;gap:16px;align-content:center}
+.s-txt .kind{font:700 12px Orbitron,sans-serif;letter-spacing:.22em;color:var(--acc2);text-shadow:0 0 10px var(--acc)}
+.s-txt .kind b{display:inline-block;margin-right:14px;padding:4px 9px;border:1px solid var(--acc);border-radius:6px;color:#fff}
+.s-txt h3{font:900 clamp(40px,5.6vw,92px)/.95 Orbitron,sans-serif;letter-spacing:-.01em;color:#fff;text-shadow:0 0 30px var(--acc)}
+.s-txt p{margin:0;color:#c3c8e4;font-size:clamp(15px,1.25vw,18px);max-width:34em}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font:700 12px Orbitron,sans-serif;letter-spacing:.06em;padding:6px 11px;border-radius:8px;border:1px solid #ffffff22;background:#ffffff08;color:#dfe3ff}
+.s-act{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.s-act .btn{min-height:50px;padding:0 22px;font-size:14px}
+/* monitor */
+.mon{position:relative;border-radius:18px;padding:2px;background:conic-gradient(from var(--a),var(--acc),#1c1d2c 25%,#1c1d2c 55%,var(--blue) 65%,#1c1d2c 85%,var(--acc));animation:spin 7s linear infinite;box-shadow:0 30px 80px #000c,0 0 60px var(--tint)}
+.mon-in{border-radius:16px;background:#05050a;overflow:hidden}
+.mon-bar{display:flex;align-items:center;gap:7px;padding:10px 14px;border-bottom:1px solid #ffffff12;font:700 11px Orbitron,sans-serif;letter-spacing:.12em;color:var(--mute)}
+.mon-bar i{width:10px;height:10px;border-radius:50%;background:#ff5f57}.mon-bar i:nth-child(2){background:#febc2e}.mon-bar i:nth-child(3){background:#28c840;margin-right:10px}
+.mon-bar span{margin-left:auto;color:var(--acc2)}
+.screen{position:relative;display:block;width:100%;aspect-ratio:16/10;border:0;padding:0;background:#000;overflow:hidden}
+.screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;opacity:0;transform:scale(1.08);transition:opacity .9s,transform 4s linear}
+.screen img.cur{opacity:1;transform:scale(1)}
+.screen::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 60%,#000a),repeating-linear-gradient(0deg,#ffffff07 0 1px,transparent 1px 3px)}
+.scan{position:absolute;left:0;right:0;height:30%;z-index:1;pointer-events:none;background:linear-gradient(180deg,transparent,var(--tint),transparent);animation:scan 3.5s linear infinite}
+@keyframes scan{from{top:-30%}to{top:100%}}
+.mon-foot{display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13px;color:#c9cef0;min-height:46px}
+.mon-foot .pips{display:flex;gap:5px;margin-left:auto;flex:none}
+.mon-foot .pips i{width:22px;height:4px;border-radius:2px;background:#ffffff22}
+.mon-foot .pips i.on{background:var(--acc);box-shadow:0 0 8px var(--acc)}
+.screen .flowv{position:absolute;inset:0;aspect-ratio:auto}
+/* rail + counter (pinned mode) */
+.rail,.count{display:none}
+.pin .reel .stage{height:100vh;position:sticky;top:0;overflow:hidden}
+.pin .slide{position:absolute;inset:0;padding-top:96px;padding-bottom:70px;padding-right:calc(max(5vw,16px) + 190px);clip-path:inset(100% 0 0 0);transition:clip-path 1.05s cubic-bezier(.77,0,.18,1)}
+.pin .slide.shown{clip-path:inset(0 0 0 0)}
+.pin .slide .s-txt>*,.pin .slide .mon{opacity:0;transform:translateY(50px);transition:opacity .7s,transform .9s cubic-bezier(.2,.9,.2,1)}
+.pin .slide.on .s-txt>*,.pin .slide.on .mon{opacity:1;transform:none}
+.pin .slide.on .s-txt>*:nth-child(2){transition-delay:.12s}.pin .slide.on .s-txt>*:nth-child(3){transition-delay:.2s}.pin .slide.on .s-txt>*:nth-child(4){transition-delay:.28s}.pin .slide.on .s-txt>*:nth-child(5){transition-delay:.36s}
+.pin .slide.on .mon{transition-delay:.18s}
+.pin .slide .bignum{transform:translateY(30%);transition:transform 1.4s cubic-bezier(.2,.9,.2,1)}
+.pin .slide.on .bignum{transform:none}
+.pin .rail{position:absolute;z-index:20;right:max(5vw,16px);top:50%;transform:translateY(-50%);display:grid;gap:4px;width:170px}
+.rail button{display:flex;gap:10px;align-items:center;background:none;border:0;padding:7px 0;text-align:left;font:700 12px Orbitron,sans-serif;letter-spacing:.08em;color:#ffffff4d;transition:.3s}
+.rail button b{font-weight:900;color:inherit;width:22px}
+.rail button::after{content:"";height:2px;flex:1;background:currentColor;transform:scaleX(.2);transform-origin:0 50%;transition:.4s}
+.rail button.on{color:#fff;text-shadow:0 0 10px var(--cyan)}
+.rail button.on::after{transform:scaleX(1);background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+.rail button:hover{color:#fff}
+.pin .count{position:absolute;z-index:20;left:max(5vw,16px);bottom:22px;display:flex;align-items:center;gap:16px;font:900 14px Orbitron,sans-serif;letter-spacing:.14em;color:var(--mute)}
+.count b{font-size:30px;color:#fff;text-shadow:0 0 14px var(--red)}
+.count i{display:block;width:160px;height:2px;background:linear-gradient(90deg,var(--red),var(--cyan)) 0 0/calc(var(--p,0)*100%) 100% no-repeat,#ffffff1a}
+@media(max-width:1000px){.slide{grid-template-columns:minmax(0,1fr);padding-block:56px}.s-txt h3{font-size:clamp(36px,10vw,64px)}.bignum{font-size:clamp(150px,48vw,300px)}}
+
+/* flow visual */
+.flowv{aspect-ratio:16/10;display:grid;place-items:center;background:radial-gradient(70% 70% at 50% 50%,#1f6bff22,#000 70%);padding:18px}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;width:100%}
+.flow div{position:relative;text-align:center;padding:18px 6px;border-radius:14px;border:2px solid var(--blue);font:900 clamp(13px,1.6vw,18px) Orbitron,sans-serif;box-shadow:0 0 18px #1f6bff88,inset 0 0 18px #1f6bff44}
+.flow div:nth-child(2){border-color:var(--red);box-shadow:0 0 18px #ff1f4b88,inset 0 0 18px #ff1f4b44}
+.flow small{display:block;font:600 11px Manrope,sans-serif;color:var(--mute);margin-top:4px}
+.flow div:not(:last-child)::after{content:"";position:absolute;right:-24px;top:50%;width:22px;height:2px;background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+
+/* lightbox */
+dialog{width:min(1200px,96vw);max-height:94vh;padding:0;border:0;border-radius:22px;background:#05050a;color:var(--ink);box-shadow:0 0 0 2px var(--red),0 0 60px #ff1f4b88,0 0 140px #1f6bff55;overflow:auto}
+dialog::backdrop{background:#000000d9;backdrop-filter:blur(6px)}
+.lb{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.lb-img{position:relative;background:#000;display:grid;align-content:center}
+.lb-img img{width:100%;max-height:72vh;object-fit:contain}
+.lb-nav{position:absolute;inset:auto 0 50%;display:flex;justify-content:space-between;padding:0 10px;transform:translateY(50%);pointer-events:none}
+.lb-nav button{pointer-events:auto;width:46px;height:46px;border-radius:50%;border:2px solid var(--cyan);background:#030305cc;font-size:20px;box-shadow:0 0 14px #22d3ff88}
+.lb-th{display:flex;gap:8px;padding:12px;flex-wrap:wrap;background:#030305}
+.lb-th button{width:84px;height:54px;padding:0;border-radius:8px;overflow:hidden;border:2px solid var(--line);background:#000;opacity:.5}
+.lb-th button[aria-pressed=true]{opacity:1;border-color:var(--red);box-shadow:0 0 12px var(--red)}
+.lb-th img{width:100%;height:100%;object-fit:cover;object-position:top}
+.lb-txt{padding:28px 26px;display:grid;gap:14px;align-content:start}
+.lb-txt h3{font:900 30px Orbitron,sans-serif}
+.lb-txt p{margin:0;color:#c3c8e4}
+.lb-txt ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.lb-txt li{padding-left:24px;position:relative}
+.lb-txt li::before{content:"";position:absolute;left:0;top:.6em;width:12px;height:3px;border-radius:2px;background:var(--red);box-shadow:0 0 8px var(--red)}
+.x{position:absolute;right:12px;top:12px;z-index:3;width:44px;height:44px;border-radius:12px;border:2px solid var(--red);background:#030305cc;font-size:18px;box-shadow:0 0 14px #ff1f4b88}
+@media(max-width:860px){.lb{grid-template-columns:minmax(0,1fr)}}
+
+/* ===== SERVICES: big interactive list ===== */
+.svl{border-top:1px solid #ffffff1a}
+.sv{position:relative;display:grid;grid-template-columns:70px minmax(0,1fr) auto 56px;align-items:center;gap:20px;padding:clamp(22px,2.6vw,34px) 18px;border-bottom:1px solid #ffffff1a;text-decoration:none;overflow:hidden;isolation:isolate}
+.sv::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--c1),var(--c2));transform:scaleY(0);transform-origin:50% 100%;transition:transform .5s cubic-bezier(.77,0,.18,1)}
+.sv:nth-child(odd){--c1:#ff1f4b;--c2:#a3123a}.sv:nth-child(even){--c1:#1f6bff;--c2:#0b3aa8}
+.sv .n{font:900 14px Orbitron,sans-serif;letter-spacing:.1em;color:var(--cyan);transition:color .3s}
+.sv h3{font:900 clamp(26px,4.2vw,62px)/1 Orbitron,sans-serif;color:#fff;transition:transform .5s cubic-bezier(.2,.9,.2,1),letter-spacing .5s}
+.sv p{margin:8px 0 0;color:var(--mute);font-size:15px;max-width:40em;transition:color .3s}
+.sv .dur{font:700 12px Orbitron,sans-serif;letter-spacing:.08em;color:#cfd6ff;padding:8px 13px;border-radius:999px;border:1px solid #ffffff33;white-space:nowrap}
+.sv .arr{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;border:2px solid #ffffff33;font-size:22px;transition:transform .5s,background .3s,border-color .3s}
+.sv:hover::before,.sv:focus-visible::before{transform:scaleY(1)}
+.sv:hover h3{transform:translateX(18px);letter-spacing:.02em}
+.sv:hover .n,.sv:hover p{color:#fff}
+.sv:hover .arr{transform:rotate(-45deg);background:#fff;color:#000;border-color:#fff}
+.sv.own h3{color:transparent;-webkit-text-stroke:1.5px #fff}
+.sv.own:hover h3{color:#fff}
+@media(max-width:760px){.sv{grid-template-columns:44px minmax(0,1fr) 44px}.sv .dur{grid-column:2;justify-self:start}.sv .arr{width:44px;height:44px;grid-row:1;grid-column:3}}
+#pv{position:fixed;left:0;top:0;z-index:35;width:340px;aspect-ratio:16/10;margin:-110px 0 0 -170px;border-radius:14px;overflow:hidden;pointer-events:none;border:2px solid var(--cyan);box-shadow:0 0 40px #22d3ff88,0 30px 80px #000;transform:scale(0) rotate(-8deg);transition:transform .45s cubic-bezier(.2,.9,.2,1);display:none}
+.cur-on #pv{display:block}
+#pv.on{transform:scale(1) rotate(-4deg)}
+#pv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+
+/* ===== PROCESS: timeline drawn on scroll ===== */
+.tl{position:relative;max-width:1000px;margin:0 auto;padding:10px 0}
+.tl::before,.tl .fill{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;margin-left:-1px;background:#ffffff14}
+.tl .fill{background:linear-gradient(var(--red),var(--blue),var(--cyan));box-shadow:0 0 14px var(--red),0 0 30px var(--blue);transform-origin:50% 0;transform:scaleY(var(--t,0))}
+.st{position:relative;width:calc(50% - 56px);margin-bottom:46px;padding:28px 28px 26px;border-radius:20px;border:1px solid #ffffff14;background:linear-gradient(160deg,#0c0c16,#05050a);transition:border-color .5s,box-shadow .5s,opacity .6s,transform .8s cubic-bezier(.2,.9,.2,1);opacity:.25;transform:translateX(-40px)}
+.st:nth-child(odd of .st){margin-left:auto;transform:translateX(40px)}
+.st.lit{opacity:1;transform:none!important;border-color:#ff1f4b66;box-shadow:0 0 40px #ff1f4b22}
+.st:nth-child(even of .st).lit{border-color:#22d3ff66;box-shadow:0 0 40px #22d3ff22}
+.st .num{position:absolute;right:18px;top:6px;font:900 74px/1 Orbitron,sans-serif;color:transparent;-webkit-text-stroke:1.5px #ffffff22}
+.st .node{position:absolute;top:30px;width:22px;height:22px;border-radius:50%;background:#030305;border:2px solid #ffffff33;transition:.5s}
+.st:nth-child(even of .st) .node{right:-68px}
+.st:nth-child(odd of .st) .node{left:-68px}
+.st.lit .node{border-color:var(--cyan);background:var(--cyan);box-shadow:0 0 0 6px #22d3ff22,0 0 20px var(--cyan)}
+.st small{font:700 11px Orbitron,sans-serif;letter-spacing:.2em;color:var(--red2)}
+.st h3{font:900 clamp(20px,2.2vw,28px) Orbitron,sans-serif;margin:10px 0}
+.st p{margin:0;color:#b7bcda}
+@media(max-width:820px){.tl::before,.tl .fill{left:11px}.st,.st:nth-child(odd of .st){width:auto;margin-left:44px;transform:translateY(30px)}.st:nth-child(even of .st) .node,.st:nth-child(odd of .st) .node{left:-44px;right:auto}}
+
+/* ===== KINETIC STACK ===== */
+.kin{padding:clamp(50px,7vw,100px) 0;overflow:hidden;border-block:1px solid #ffffff10;background:radial-gradient(60% 100% at 50% 50%,#1f6bff14,transparent 70%)}
+.kin .row{white-space:nowrap;font:900 clamp(46px,8.4vw,130px)/1.08 Orbitron,sans-serif;letter-spacing:-.01em}
+.kin .row>div{display:inline-flex;gap:.45em;will-change:transform}
+.kin span{color:transparent;-webkit-text-stroke:1.5px #ffffff40;transition:color .3s,-webkit-text-stroke-color .3s,text-shadow .3s}
+.kin .row:nth-child(1) span:hover,.kin span.r{color:#fff;-webkit-text-stroke-color:var(--red);text-shadow:0 0 20px var(--red),0 0 50px var(--red)}
+.kin .row:nth-child(2) span:hover,.kin span.b{color:#fff;-webkit-text-stroke-color:var(--cyan);text-shadow:0 0 20px var(--cyan),0 0 50px var(--blue)}
+.kin .row:nth-child(3) span:hover{color:#fff;-webkit-text-stroke-color:var(--red2);text-shadow:0 0 20px var(--red)}
+.kin em{font-style:normal;color:var(--red);-webkit-text-stroke:0;text-shadow:0 0 14px var(--red);font-size:.5em;align-self:center}
+
+/* contact */
+.contact{overflow:hidden;background:radial-gradient(50% 70% at 0% 100%,#ff1f4b30,transparent 70%),radial-gradient(50% 70% at 100% 0%,#1f6bff30,transparent 70%),#030305;border-top:1px solid #ff1f4b44}
+.contact .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:46px;align-items:center}
+.sign{font-family:Monoton,Orbitron,sans-serif;font-weight:400;font-size:clamp(30px,3.9vw,58px);line-height:1.15}
+@media(max-width:860px){.sign{font-size:clamp(30px,8.4vw,66px)}}
+.sign span{display:block}
+.contact p{color:#c3c8e4;max-width:30em;margin:22px 0 0}
+.cl{display:grid;gap:12px}
+.cl a,.cl button{display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;text-decoration:none;padding:18px 20px;min-height:64px;border-radius:16px;border:1px solid var(--line);background:#05050acc;font-weight:800;font-size:17px;transition:.25s;overflow-wrap:anywhere}
+.cl small{display:block;font:700 11px Orbitron,sans-serif;letter-spacing:.14em;color:var(--mute)}
+.cl a:hover,.cl button:hover{border-color:var(--cyan);box-shadow:0 0 26px #22d3ff55}
+.cl .tg{border:2px solid var(--red);box-shadow:0 0 24px #ff1f4b66,inset 0 0 18px #ff1f4b33}
+.cl i{font-style:normal;font-size:22px;color:var(--cyan);text-shadow:0 0 10px var(--cyan);flex:none}
+@media(max-width:860px){.contact .in{grid-template-columns:minmax(0,1fr)}}
+/* contact extras */
+.contact{position:relative;padding-top:0}
+.cmarq{margin-inline:calc(-1 * max(5vw,16px));overflow:hidden;white-space:nowrap;padding:clamp(30px,4vw,56px) 0;margin-bottom:clamp(30px,5vw,70px);border-bottom:1px solid #ffffff10;font:900 clamp(56px,11vw,170px)/1 Orbitron,sans-serif}
+.cmarq>div{display:inline-flex;gap:.35em;animation:mv 30s linear infinite}
+.cmarq span{color:#fff;text-shadow:0 0 18px var(--red),0 0 50px #ff1f4b88}
+.cmarq span.f{color:transparent;-webkit-text-stroke:2px var(--cyan);text-shadow:none}
+.cmarq em{font-style:normal;color:var(--red);font-size:.45em;align-self:center;text-shadow:0 0 14px var(--red)}
+.avail{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;padding:8px 14px;border-radius:999px;border:1px solid #2bff9a55;background:#2bff9a10;font:700 12px Orbitron,sans-serif;letter-spacing:.08em;color:#bfffe0}
+.avail i{width:9px;height:9px;border-radius:50%;background:#2bff9a;box-shadow:0 0 0 0 #2bff9a88;animation:ping 1.8s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px #2bff9a00}100%{box-shadow:0 0 0 0 #2bff9a00}}
+.orb{position:relative;display:grid;place-items:center;width:170px;height:170px;margin-top:34px;border-radius:50%;text-decoration:none;background:radial-gradient(circle,#ff1f4b 0 34%,transparent 35%);box-shadow:0 0 50px #ff1f4b55;transition:transform .3s}
+.orb svg{position:absolute;inset:0;width:100%;height:100%;animation:rot 14s linear infinite}
+.orb text{font:700 13.5px Orbitron,sans-serif;letter-spacing:.18em;fill:#dff6ff}
+.orb b{position:relative;font-size:34px;color:#fff;transition:transform .4s}
+.orb:hover b{transform:rotate(45deg) scale(1.15)}
+.orb:hover svg{animation-duration:4s}
+@keyframes rot{to{transform:rotate(360deg)}}
+/* stats */
+.stats{border-block:1px solid #ffffff10;background:radial-gradient(50% 100% at 50% 0%,#ff1f4b14,transparent 70%)}
+.st-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.st-grid>div{padding:10px clamp(16px,2.4vw,36px);border-left:1px solid #ffffff14;display:grid;gap:10px;align-content:start}
+.st-grid>div:first-child{border-left:0;padding-left:0}
+.st-grid b{white-space:nowrap;font:900 clamp(36px,4.6vw,76px)/1 Orbitron,sans-serif;color:#fff;font-variant-numeric:tabular-nums}
+.st-grid>div:nth-child(odd) b{text-shadow:0 0 14px var(--red),0 0 40px #ff1f4b99}
+.st-grid>div:nth-child(even) b{text-shadow:0 0 14px var(--cyan),0 0 40px #1f6bff99}
+.st-grid span{color:var(--mute);font-size:15px;max-width:16em}
+@media(max-width:860px){.st-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:34px}.st-grid>div:nth-child(3){border-left:0;padding-left:0}}
+/* footer */
+footer{padding:0 max(5vw,16px) 26px;color:var(--mute);font-size:14px;border-top:1px solid var(--line);overflow:hidden}
+.fbig{font:900 clamp(30px,9vw,190px)/1 Orbitron,sans-serif;letter-spacing:-.02em;text-align:center;color:transparent;-webkit-text-stroke:1.5px #ffffff26;background:linear-gradient(90deg,var(--red),var(--blue),var(--cyan)) 0 0/0% 100% no-repeat;-webkit-background-clip:text;background-clip:text;transition:background-size 1.2s cubic-bezier(.77,0,.18,1);padding:clamp(20px,3vw,40px) 0 10px;white-space:nowrap}
+footer:hover .fbig{background-size:100% 100%}
+.frow{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+#totop{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #ffffff22;background:none;font:700 12px Orbitron,sans-serif;letter-spacing:.1em;color:#fff}
+#totop:hover{border-color:var(--cyan);box-shadow:0 0 18px #22d3ff66}
+/* scroll: neon scrollbar, progress, dots */
+html{scrollbar-color:var(--red) #07070c;scrollbar-width:thin}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#07070c}
+::-webkit-scrollbar-thumb{border-radius:10px;background:linear-gradient(var(--red),var(--blue));box-shadow:0 0 10px var(--red)}
+#prog{position:fixed;left:0;top:0;z-index:60;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--red),var(--blue),var(--cyan));box-shadow:0 0 12px var(--red),0 0 24px var(--blue)}
+.dots{position:fixed;right:max(14px,1.4vw);top:50%;z-index:45;transform:translateY(-50%);display:grid;gap:6px}
+.dots a{display:flex;align-items:center;justify-content:flex-end;gap:10px;min-height:28px;text-decoration:none;font:700 11px Orbitron,sans-serif;letter-spacing:.1em;color:transparent;transition:.25s}
+.dots a i{width:10px;height:10px;border-radius:50%;border:2px solid #ffffff55;transition:.25s;flex:none}
+.dots a:hover{color:var(--mute)}
+.dots a:hover,.dots a:focus-visible{color:#fff;text-shadow:0 0 8px var(--cyan)}
+.dots a.on i{border-color:var(--cyan);background:var(--cyan);box-shadow:0 0 12px var(--cyan);transform:scale(1.3)}
+@media(max-width:1000px){.dots{display:none}}
+
+
+/* scroll-driven effects */
+@supports (animation-timeline:view()){
+  @media(prefers-reduced-motion:no-preference){
+    .portal{animation:sink linear both;animation-timeline:scroll(root);animation-range:0 100vh}
+    .hero .in>div:first-child{animation:lift linear both;animation-timeline:scroll(root);animation-range:0 90vh}
+    @keyframes sink{to{transform:scale(.7) rotate(-14deg);opacity:.2}}
+    @keyframes lift{to{transform:translateY(-90px);opacity:0}}
+    .reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+    @keyframes rise{from{opacity:0;transform:translateY(70px) scale(.94)}}
+    .sv.reveal{animation-name:slidein}
+    @keyframes slidein{from{opacity:0;transform:translateX(-80px)}}
+    .tape.t1{animation:sk1 linear both;animation-timeline:view()}
+    .tape.t2{animation:sk2 linear both;animation-timeline:view()}
+    @keyframes sk1{from{transform:rotate(-1.6deg) translateX(-5%)}to{transform:rotate(-1.6deg) translateX(5%)}}
+    @keyframes sk2{from{transform:rotate(1.2deg) translateX(5%)}to{transform:rotate(1.2deg) translateX(-5%)}}
+  }
+}
+
+/* preloader */
+#pre{position:fixed;inset:0;z-index:100;display:grid;place-items:center;pointer-events:none}
+.pre-h{position:absolute;left:0;right:0;height:50.5%;background:#030305;transition:transform .9s cubic-bezier(.77,0,.18,1)}
+.pre-h.top{top:0;border-bottom:2px solid var(--red);box-shadow:0 6px 40px #ff1f4b66}
+.pre-h.bot{bottom:0;border-top:2px solid var(--blue);box-shadow:0 -6px 40px #1f6bff66}
+.pre-in{position:relative;width:min(560px,86vw);display:grid;gap:14px;transition:opacity .35s}
+.pre-log{font:500 12px/1.9 Orbitron,sans-serif;letter-spacing:.14em;color:var(--cyan);min-height:7.6em;text-shadow:0 0 8px var(--cyan)}
+.pre-log div:last-child{color:#fff}
+.pre-num{font:900 clamp(64px,14vw,150px)/1 Orbitron,sans-serif;color:#fff;text-shadow:0 0 14px var(--red),0 0 40px var(--red),0 0 90px #ff1f4b88}
+.pre-num small{font-size:.3em;color:var(--cyan);text-shadow:0 0 10px var(--cyan)}
+.pre-bar{height:3px;background:var(--line)}
+.pre-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--red),var(--cyan));box-shadow:0 0 12px var(--red)}
+#pre.out .pre-in{opacity:0}
+#pre.out .pre-h.top{transform:translateY(-102%)}
+#pre.out .pre-h.bot{transform:translateY(102%)}
+
+/* split name */
+.split{white-space:nowrap}
+h1 .split .ch{display:inline-block;opacity:0}
+.ready .ch{animation:chin 1s cubic-bezier(.2,.9,.2,1) both;animation-delay:calc(var(--d) * 55ms + var(--b,0ms))}
+.nb .ch{--b:280ms}
+@keyframes chin{0%{opacity:0;transform:translateY(60%) scale(1.6);color:var(--cyan)}55%{opacity:1}100%{opacity:1;transform:none}}
+
+/* cursor + grain */
+#cur,#cdot{position:fixed;left:0;top:0;z-index:90;pointer-events:none;display:none}
+.cur-on #cur,.cur-on #cdot{display:block}
+.cur-on,.cur-on a,.cur-on button{cursor:none}
+#cur{width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;border:1.5px solid var(--cyan);box-shadow:0 0 14px #22d3ff88,inset 0 0 10px #22d3ff44;display:none;place-items:center;transition:width .25s,height .25s,margin .25s,border-color .25s,background .25s}
+.cur-on #cur{display:grid}
+#cur.big{width:92px;height:92px;margin:-46px 0 0 -46px;border-color:var(--red);background:#ff1f4b22;box-shadow:0 0 24px #ff1f4b99}
+#cur.hov{width:62px;height:62px;margin:-31px 0 0 -31px;border-color:var(--red)}
+#curl{font:800 10px Orbitron,sans-serif;letter-spacing:.12em;color:#fff;opacity:0;transition:opacity .2s}
+#cur.big #curl{opacity:1}
+#cdot{width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:#fff;box-shadow:0 0 8px #fff,0 0 16px var(--red)}
+#grain{position:fixed;inset:0;z-index:49;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* portal tilt + speech */
+.portal{perspective:1000px}
+.tilt{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform}
+.tilt .chip{transform:translateZ(70px)}
+.tilt .face{transform:translateZ(20px)}
+.say{position:absolute;z-index:3;left:50%;bottom:-6%;transform:translateX(-50%);width:min(92%,380px);padding:12px 16px;border-radius:14px;background:#05050ae6;border:1px solid var(--cyan);box-shadow:0 0 22px #22d3ff55;font-size:14px;line-height:1.45;min-height:64px}
+.say small{display:block;font:800 10px Orbitron,sans-serif;letter-spacing:.2em;color:var(--cyan);margin-bottom:3px}
+.caret{display:inline-block;width:8px;height:14px;margin-left:3px;vertical-align:-2px;background:var(--cyan);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.chip.c3{bottom:auto;top:16%;left:auto;right:4%}
+
+/* monitor tilt + glare */
+.mon{transform:perspective(1200px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.pin .slide.on .mon{transform:perspective(1200px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.mon-in{position:relative}
+.mon-in::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(500px circle at var(--mx,50%) var(--my,50%),#ffffff1c,transparent 45%)}
+.mon:hover .mon-in::after{opacity:1}
+/* scramble */
+.scr{font-variant-ligatures:none}
+.btn{will-change:transform}
+
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}html{scroll-behavior:auto}#glow{display:none}.ch{opacity:1}#pre{display:none}}
+@media(hover:none){#glow{display:none}}
+</style>
+<script type="importmap">{"imports":{"three":"./holo/three.module.min.js","three/addons/":"./holo/addons/"}}</script>
+<style>
+/* live hologram */
+.face canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity 1.4s;cursor:pointer}
+.face img{transition:opacity 1.4s}
+.face.live canvas{opacity:1}.face.live img{opacity:0}
+.tilt{pointer-events:none}.tilt .face{pointer-events:auto}
+.hcmd{position:absolute;z-index:3;left:0;right:0;top:calc(106% + 14px);display:flex;justify-content:center;gap:8px;flex-wrap:wrap;opacity:0;transform:translateY(8px);transition:.6s}
+.hcmd.on{opacity:1;transform:none}.hero .portal{margin-bottom:70px}
+.hcmd button{font:700 11px Orbitron,sans-serif;letter-spacing:.12em;color:#c9f5ff;background:#05050acc;border:1px solid #22d3ff66;border-radius:999px;padding:9px 14px;cursor:pointer;transition:.25s}
+.hcmd button:hover,.hcmd button.act{border-color:var(--cyan);box-shadow:0 0 18px #22d3ff88,inset 0 0 12px #22d3ff44;color:#fff}
+.hcmd button:nth-child(2):hover{border-color:var(--red);box-shadow:0 0 18px #ff1f4b88,inset 0 0 12px #ff1f4b44}
+.say .wave{display:inline-flex;gap:2px;height:10px;margin-left:8px;vertical-align:-1px}
+.say .wave i{width:2px;background:var(--cyan);border-radius:2px;height:20%;transition:height .08s}
+/* floating Jarvis guide */
+.jdock{position:fixed;z-index:60;left:18px;bottom:18px;display:flex;align-items:center;gap:12px;max-width:min(380px,calc(100vw - 36px));padding:10px 16px 10px 10px;border-radius:18px;background:#05050ae8;border:1px solid #22d3ff55;box-shadow:0 0 30px #22d3ff33;backdrop-filter:blur(10px);transform:translateY(140%);opacity:0;transition:transform .7s cubic-bezier(.2,.9,.2,1),opacity .5s;cursor:pointer;text-align:left;color:inherit;font:inherit}
+.jdock.on{transform:none;opacity:1}
+.jdock .orbj{flex:none;width:44px;height:44px;border-radius:50%;background:radial-gradient(circle at 50% 40%,#bff6ff,#22d3ff 35%,#1f6bff 70%,#0000 72%);box-shadow:0 0 20px #22d3ffaa;animation:jpulse 2.4s ease-in-out infinite;position:relative}
+.jdock .orbj::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px dashed #22d3ff88;animation:spinz 8s linear infinite}
+@keyframes jpulse{50%{transform:scale(.9);box-shadow:0 0 34px #22d3ff}}
+@keyframes spinz{to{transform:rotate(360deg)}}
+.jdock small{display:block;font:800 9px Orbitron,sans-serif;letter-spacing:.22em;color:var(--cyan);margin-bottom:2px}
+.jdock span{font-size:13px;line-height:1.4;color:#dfe9ff}
+@media(max-width:700px){.jdock{left:10px;bottom:10px;padding:8px 12px 8px 8px}.jdock .orbj{width:34px;height:34px}.jdock span{font-size:12px}}
+/* summon flash */
+.summon{position:fixed;inset:0;z-index:90;pointer-events:none;background:radial-gradient(circle at 50% 40%,#22d3ff55,#0000 60%);opacity:0}
+.summon.go{animation:sflash 1.2s ease-out}
+@keyframes sflash{10%{opacity:1}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.jdock{transition:none}.jdock .orbj,.jdock .orbj::after{animation:none}}
+</style>
+</head>
+<body>
+<div id="pre" aria-hidden="true">
+  <div class="pre-h top"></div><div class="pre-h bot"></div>
+  <div class="pre-in">
+    <div class="pre-log" id="prelog"></div>
+    <div class="pre-num"><span id="prenum">0</span><small>%</small></div>
+    <div class="pre-bar"><i id="prebar"></i></div>
+  </div>
+</div>
+<div id="cur" aria-hidden="true"><span id="curl"></span></div><div id="cdot" aria-hidden="true"></div>
+<div id="grain" aria-hidden="true"></div>
+<div id="glow" aria-hidden="true"></div>
+<div id="prog" aria-hidden="true"></div>
+<div class="dots" id="dots" aria-label="Bo'limlar"></div>
+
+<nav>
+  <a class="logo" href="#top"><b>PA</b>ABDUJALILOV</a>
+  <div class="links">
+    <a href="#ishlar"><span lang="uz">Ishlar</span><span lang="ru">Работы</span></a>
+    <a href="#xizmat"><span lang="uz">Xizmatlar</span><span lang="ru">Услуги</span></a>
+    <a href="#aloqa"><span lang="uz">Aloqa</span><span lang="ru">Контакты</span></a>
+  </div>
+  <div class="lng" role="group" aria-label="Til">
+    <button type="button" id="l-uz" aria-pressed="true">UZ</button>
+    <button type="button" id="l-ru" aria-pressed="false">RU</button>
+  </div>
+</nav>
+
+<header class="hero band" id="top">
+  <canvas id="grid" aria-hidden="true"></canvas>
+  <div class="in">
+    <div>
+      <div class="boot" aria-hidden="true">
+        <span>&gt; AI CORE ........ OK</span>
+        <span>&gt; 3D ENGINE ...... OK</span>
+        <span><i></i><b id="clock"></b></span>
+      </div>
+      <h1 aria-label="Paxlavonjon Abdujalilov"><span class="nr flick split" aria-hidden="true">Paxlavonjon</span><span class="nb flick split" aria-hidden="true">Abdujalilov</span></h1>
+      <div class="role"><b>AI agentlar</b> · <i>3D saytlar</i> · <b>Bitrix24</b> · <i>1C</i></div>
+      <p><span lang="uz">Biznes uchun ovozli AI yordamchilar, 3D effektli saytlar va integratsiyalar yarataman: g'oyadan ishlaydigan mahsulotgacha. Masofadan ishlayman.</span><span lang="ru">Создаю голосовых AI-ассистентов, сайты с 3D-эффектами и интеграции для бизнеса — от идеи до работающего продукта. Работаю удалённо.</span></p>
+      <div class="cta">
+        <a class="btn r" href="#aloqa"><span lang="uz">Loyiha muhokama qilish</span><span lang="ru">Обсудить проект</span> →</a>
+        <a class="btn b" href="#ishlar"><span lang="uz">Ishlarni ko'rish</span><span lang="ru">Смотреть работы</span></a>
+      </div>
+      <div class="nums">
+        <div><b>4+</b><span lang="uz">yil tajriba</span><span lang="ru">года опыта</span></div>
+        <div><b>6</b><span lang="uz">tayyor loyiha</span><span lang="ru">готовых проектов</span></div>
+        <div><b>UZ RU EN</b><span lang="uz">ish tillari</span><span lang="ru">языки работы</span></div>
+      </div>
+    </div>
+    <div class="portal">
+      <div class="tilt" id="tilt" aria-hidden="true">
+        <div class="halo"></div>
+        <div class="ring r3"></div><div class="ring"></div><div class="ring r2"></div>
+        <div class="face" id="face"><img src="img/jarvis-main.jpg" alt=""><canvas id="holo"></canvas></div>
+        <span class="chip c1">J.A.R.V.I.S · ONLINE</span>
+        <span class="chip c2">VOICE · UZ / EN</span>
+        <span class="chip c3">12 AI AGENTS</span>
+      </div>
+      <div class="say" aria-live="polite"><small>JARVIS <span class="wave" id="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></small><span id="say"></span><b class="caret"></b></div>
+    <div class="hcmd" id="hcmd" role="group" aria-label="Jarvis buyruqlari">
+      <button type="button" data-act="dance"><span lang="uz">RAQS</span><span lang="ru">ТАНЕЦ</span></button>
+      <button type="button" data-act="spell"><span lang="uz">SEHR</span><span lang="ru">МАГИЯ</span></button>
+      <button type="button" data-act="hello"><span lang="uz">SALOM</span><span lang="ru">ПРИВЕТ</span></button>
+    </div>
+    </div>  </div>
+</header>
+
+<div class="tapes" aria-hidden="true">
+  <div class="tape t1"><div id="tape1"></div></div>
+  <div class="tape t2"><div id="tape2"></div></div>
+</div>
+
+<div class="reel-intro">
+  <div class="in hd">
+    <small>// PORTFOLIO · 06 PROJECTS</small>
+    <h2><span class="nr scr" lang="uz">Ishlarim</span><span class="nr scr" lang="ru">Работы</span></h2>
+    <p><span lang="uz">Pastga aylantiring: har bir loyiha alohida sahna bo'lib ochiladi. Ekranni bossangiz, barcha ko'rinishlari katta oynada chiqadi.</span><span lang="ru">Прокручивайте: каждый проект открывается отдельной сценой. Нажмите на экран, чтобы увидеть все виды крупно.</span></p>
+  </div>
+</div>
+<section class="reel" id="ishlar">
+  <div class="stage">
+    <div id="slides"></div>
+    <div class="rail" id="rail"></div>
+    <div class="count" aria-hidden="true"><b id="cnum">01</b><i id="cbar"></i><span>06</span></div>
+  </div>
+</section>
+
+<section class="band stats" aria-label="Raqamlar">
+  <div class="in">
+    <div class="st-grid">
+      <div><b data-to="12">0</b><span lang="uz">AI agent bitta Jarvis ichida ishlaydi</span><span lang="ru">AI-агентов работают внутри одного Jarvis</span></div>
+      <div><b data-to="2291">0</b><span lang="uz">qonun moddasi Huquq AI bazasida</span><span lang="ru">статьи закона в базе Huquq AI</span></div>
+      <div><b data-to="14">0</b><span lang="uz">bo'lim MEXON korporativ saytida</span><span lang="ru">разделов на сайте MEXON</span></div>
+      <div><b data-to="3">0</b><span lang="uz">til: o'zbek, rus, ingliz</span><span lang="ru">языка: узбекский, русский, английский</span></div>
+    </div>
+  </div>
+</section>
+
+<dialog id="dlg" aria-label="Loyiha">
+  <button class="x" type="button" id="dlg-x" aria-label="Yopish">✕</button>
+  <div class="lb">
+    <div>
+      <div class="lb-img"><img id="lb-big" alt=""><div class="lb-nav"><button type="button" id="lb-prev" aria-label="Oldingi">‹</button><button type="button" id="lb-next" aria-label="Keyingi">›</button></div></div>
+      <div class="lb-th" id="lb-th"></div>
+    </div>
+    <div class="lb-txt" id="lb-txt"></div>
+  </div>
+</dialog>
+
+<section class="band" id="xizmat">
+  <div class="in">
+    <div class="hd">
+      <small>// SERVICES</small>
+      <h2><span class="nb scr" lang="uz">Xizmatlar</span><span class="nb scr" lang="ru">Услуги</span></h2>
+      <p><span lang="uz">Narx va muddat vazifani muhokama qilgandan keyin yozma kelishiladi.</span><span lang="ru">Цена и срок фиксируются письменно после обсуждения задачи.</span></p>
+    </div>
+    <div class="svl" id="svc"></div>
+  </div>
+</section>
+<div id="pv" aria-hidden="true"></div>
+
+<section class="kin" aria-label="Texnologiyalar">
+  <div class="row"><div id="k1"></div></div>
+  <div class="row"><div id="k2"></div></div>
+  <div class="row"><div id="k3"></div></div>
+</section>
+
+<section class="band" id="jarayon">
+  <div class="in">
+    <div class="hd">
+      <small>// PROCESS</small>
+      <h2><span class="nr scr" lang="uz">Qanday ishlaymiz</span><span class="nr scr" lang="ru">Как работаем</span></h2>
+    </div>
+    <div class="tl" id="steps"></div>
+  </div>
+</section>
+
+<section class="band contact" id="aloqa">
+  <div class="cmarq" aria-hidden="true"><div id="cm"></div></div>
+  <div class="in">
+    <div>
+      <span class="avail"><i></i><span lang="uz">Yangi loyihalarga ochiqman · masofaviy</span><span lang="ru">Открыт к новым проектам · удалённо</span></span>
+      <h2 class="sign"><span class="nr flick" lang="uz">Keling,</span><span class="nb flick" lang="uz">gaplashamiz</span><span class="nr flick" lang="ru">Давайте</span><span class="nb flick" lang="ru">обсудим</span></h2>
+      <p><span lang="uz">Vazifangizni qisqacha yozing: bir kun ichida reja va taxminiy narx bilan javob beraman.</span><span lang="ru">Коротко опишите задачу — в течение дня отвечу с планом и примерной стоимостью.</span></p>
+      <a class="orb" href="https://t.me/Abdujalilov_paxlavonjon31" target="_blank" rel="noopener" aria-label="Telegram">
+        <svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#circ">TELEGRAM ✦ YOZING ✦ НАПИШИТЕ ✦ TELEGRAM ✦ </textPath></text></svg>
+        <b>↗</b>
+      </a>
+    </div>
+    <div class="cl">
+      <a class="tg" href="https://t.me/Abdujalilov_paxlavonjon31" target="_blank" rel="noopener"><span><small>TELEGRAM</small>@Abdujalilov_paxlavonjon31</span><i>↗</i></a>
+      <button type="button" id="copy"><span><small id="copy-l"><span lang="uz">TELEFON · NUSXALASH</span><span lang="ru">ТЕЛЕФОН · КОПИРОВАТЬ</span></small>+998 99 921-20-79</span><i>⧉</i></button>
+      <a href="mailto:paxlavonjonabdujalilov2@gmail.com"><span><small>EMAIL</small>paxlavonjonabdujalilov2@gmail.com</span><i>↗</i></a>
+      <a href="https://github.com/abdujalilovpaxlavonjon-cmd" target="_blank" rel="noopener"><span><small>GITHUB</small>abdujalilovpaxlavonjon-cmd</span><i>↗</i></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="fbig" aria-hidden="true">ABDUJALILOV</div>
+  <div class="frow">
+    <span>© <span id="yr"></span> Paxlavonjon Abdujalilov</span>
+    <span><span lang="uz">AI agentlar, saytlar va integratsiyalar · Toshkent</span><span lang="ru">AI-агенты, сайты и интеграции · Ташкент</span></span>
+    <button type="button" id="totop"><span lang="uz">Yuqoriga</span><span lang="ru">Наверх</span> ↑</button>
+  </div>
+</footer>
+
+<script>
+{
+  const WORKS = [
+    {name:"J.A.R.V.I.S.", cat:"ai", size:"big",
+     kind:{uz:"Ovozli AI yordamchi",ru:"Голосовой AI-ассистент"},
+     imgs:["img/jarvis-main.jpg","img/jarvis-agents.jpg","img/jarvis-dance.jpg"],
+     cap:{uz:["Asosiy ekran: gologramma va tizim paneli","12 ta IT mutaxassis agent, boshlig'i Jarvis","Gologrammaning harakat va raqs holatlari"],ru:["Главный экран: голограмма и панель системы","12 IT-агентов во главе с Jarvis","Движения и танцы голограммы"]},
+     uz:"«Jarvis, Telegramni och» deysiz, u bajaradi. Markazda 3D gologramma ayol siymosi: tinglaydi, o'ylaydi, gapiradi va hatto raqsga tushadi.",
+     ru:"Говорите «Jarvis, открой Telegram» — и он выполняет. В центре 3D-голограмма в образе женщины: слушает, думает, говорит и даже танцует.",
+     f:{uz:["O'zbek va ingliz tilida ovozli buyruqlar","12 ta IT mutaxassis agent: kiberxavfsizlik, data, AI va boshqalar","Holo Desk: kamera orqali qo'l harakati bilan boshqarish","Tizim holati, xarita, Telegram bot, eslatmalar"],
+        ru:["Голосовые команды на узбекском и английском","12 IT-агентов: кибербезопасность, данные, AI и др.","Holo Desk: управление жестами через камеру","Статус системы, карта, Telegram-бот, напоминания"]},
+     t:["Python","Claude API","Three.js","MediaPipe","Web Speech"]},
+    {name:"B.A agent", cat:"ai",
+     kind:{uz:"Bitrix24 uchun AI agent",ru:"AI-агент для Битрикс24"},
+     imgs:["img/ba-chat.jpg","img/ba-pc.jpg","img/ba-reports.jpg"],
+     cap:{uz:["Ovozli boshqaruv va muloqot jurnali","Kompyuter faoliyati: ilovalar va soatlar","Kunlik hisobotlar"],ru:["Голосовое управление и журнал диалога","Активность компьютера: приложения и часы","Ежедневные отчёты"]},
+     uz:"Rahbar ovoz bilan buyruq beradi: agent Bitrix24'da vazifa qo'yadi, muddatlarni nazorat qiladi, kunlik hisobot tuzadi. Interfeysda zarrachali 3D gumanoid.",
+     ru:"Руководитель даёт команду голосом: агент ставит задачи в Битрикс24, контролирует сроки и составляет отчёты. В интерфейсе — 3D-гуманоид из частиц.",
+     f:{uz:["Ovozli buyruqlar: o'zbek, rus, ingliz","Vazifa qo'yish, muddat, tasdiqlash, eslatmalar","Kompyuter faoliyati monitoringi va kunlik hisobot","Telegram bot, telefondan kirish, Claude API xarajati hisoblagichi"],
+        ru:["Голосовые команды: узбекский, русский, английский","Постановка задач, сроки, приёмка, напоминания","Мониторинг активности ПК и ежедневный отчёт","Telegram-бот, доступ с телефона, счётчик расходов Claude API"]},
+     t:["Python","FastAPI","Claude API","Bitrix24 REST","Three.js"]},
+    {name:"Smotrovye yamy 3D", cat:"web", link:"https://abdujalilovpaxlavonjon-cmd.github.io/smotrovye-yamy-demo/",
+     kind:{uz:"Landing · 3D konfigurator",ru:"Лендинг · 3D-конфигуратор"},
+     imgs:["img/yama-3d.jpg","img/yama-hero.jpg","img/yama-compare.jpg"],
+     cap:{uz:["3D model va kalkulyator","Bosh ekran","Brendlar narxini solishtirish"],ru:["3D-модель и калькулятор","Главный экран","Сравнение цен брендов"]},
+     uz:"Uch ishlab chiqaruvchining plastik ko'rik chuqurlari bitta sahifada. Uzunlikni tanlasangiz, 3D model va narx darhol o'zgaradi.",
+     ru:"Смотровые ямы трёх производителей на одной странице. Выбор длины мгновенно меняет 3D-модель и цену.",
+     f:{uz:["3D model kesimda, mashina silueti bilan","Narxlarni solishtirish grafigi va jadvali","Tanlangan model avtomatik tushadigan ariza formasi"],
+        ru:["3D-модель в разрезе с силуэтом авто","График и таблица сравнения цен","Форма заявки с автоподстановкой модели"]},
+     t:["Three.js","JavaScript","SVG"]},
+    {name:"MEXON", cat:"web",
+     kind:{uz:"Korporativ sayt",ru:"Корпоративный сайт"},
+     imgs:["img/mex-hero.jpg","img/mex-projects.jpg","img/mex-services.jpg","img/mex-pricing.jpg"],
+     cap:{uz:["Bosh ekran: 3D reduktor","Loyihalar","Xizmatlar","Narxlar"],ru:["Главный экран: 3D-редуктор","Проекты","Услуги","Цены"]},
+     uz:"Mexanika firmasi sayti. 3D reduktor sahifa aylantirilganda qismlarga ajralib ochiladi.",
+     ru:"Сайт механической компании. 3D-редуктор разбирается на детали при прокрутке.",
+     f:{uz:["Three.js'da 3D reduktor animatsiyasi","3 til: o'zbek, rus, ingliz","14 bo'lim: xizmatlar, loyihalar, narxlar, ariza, SEO"],
+        ru:["Анимация 3D-редуктора на Three.js","3 языка: узбекский, русский, английский","14 разделов: услуги, проекты, цены, заявка, SEO"]},
+     t:["Three.js","JavaScript","i18n"]},
+    {name:"Huquq AI", cat:"ai",
+     kind:{uz:"Yuridik AI platforma",ru:"Юридическая AI-платформа"},
+     imgs:["img/huquq-hero.jpg"], cap:{uz:["Bosh sahifa"],ru:["Главная страница"]},
+     uz:"Shartnomani yuklaysiz: AI har bir bandni O'zbekiston kodekslari bilan solishtirib, xavflarni aniq modda bilan ko'rsatadi.",
+     ru:"Загружаете договор: AI сверяет каждый пункт с кодексами Узбекистана и показывает риски со ссылкой на статью.",
+     f:{uz:["Qonun bazasi: 2 291 modda, 3 367 tahrir","Har bir iqtibos kodda tekshiriladi","Shaxsiy ma'lumotlar avtomatik yashiriladi"],
+        ru:["База законов: 2 291 статья, 3 367 редакций","Каждая цитата проверяется кодом","Персональные данные скрываются автоматически"]},
+     t:["Python","FastAPI","Claude API","SQLite FTS5"]},
+    {name:"QMK analitika", cat:"int", flow:true,
+     kind:{uz:"1C integratsiya",ru:"Интеграция 1С"},
+     uz:"Butun 1C tizimidagi ma'lumotlar avtomatik Google Drive'ga uzatiladi va analitika uchun tayyorlanadi.",
+     ru:"Данные всей системы 1С автоматически выгружаются в Google Drive и готовятся для аналитики.",
+     f:{uz:["1C ma'lumotlarini avtomatik eksport","Google Drive'ga jadval bo'yicha uzatish","Analitika uchun tayyor tuzilma"],
+        ru:["Автоматическая выгрузка из 1С","Передача в Google Drive по расписанию","Готовая структура для аналитики"]},
+     t:["1C","Python","Google Drive API"]}
+  ];
+  const SIZES = ["big","","","wide","wide",""];
+  const CATS = [{id:"all",uz:"Hammasi",ru:"Все"},{id:"ai",uz:"AI",ru:"AI"},{id:"web",uz:"Saytlar",ru:"Сайты"},{id:"int",uz:"Integratsiya",ru:"Интеграции"}];
+  const SVC = [
+    {i:"AI",uz:["AI agent","Bitrix24 yoki 1C ga ulangan, ovoz yoki chat orqali ishlaydi."],ru:["AI-агент","Подключён к Битрикс24 или 1С, работает голосом или в чате."],d:{uz:"14 kundan",ru:"от 14 дней"}},
+    {i:"3D",uz:["Landing sahifa","Bitta sahifali sotuv sayti, 3D yoki animatsiya bilan."],ru:["Лендинг","Одностраничный продающий сайт с 3D или анимацией."],d:{uz:"4 kundan",ru:"от 4 дней"}},
+    {i:"WEB",uz:["Korporativ sayt","3–10 sahifa, ikki til, ariza formasi, SEO."],ru:["Корпоративный сайт","3–10 страниц, два языка, форма заявки, SEO."],d:{uz:"7 kundan",ru:"от 7 дней"}},
+    {i:"BOT",uz:["Telegram bot","Buyurtma, to'lov, admin panel, CRM ga ulash."],ru:["Telegram-бот","Заказы, оплата, админ-панель, связь с CRM."],d:{uz:"3 kundan",ru:"от 3 дней"}},
+    {i:"API",uz:["Integratsiya","1C, Bitrix24, Google, sayt va botlar o'rtasida ma'lumot almashinuvi."],ru:["Интеграция","Обмен данными между 1С, Битрикс24, Google, сайтом и ботами."],d:{uz:"5 kundan",ru:"от 5 дней"}}
+  ];
+  const STEPS = [
+    {uz:["Suhbat","Vazifa va maqsadni aniqlaymiz. Bepul."],ru:["Знакомство","Уточняем задачу и цель. Бесплатно."]},
+    {uz:["Reja va narx","Ishlar ro'yxati, muddat va narx yozma kelishiladi."],ru:["План и цена","Фиксируем задачи, срок и цену письменно."]},
+    {uz:["Ishlab chiqish","Har 2–3 kunda oraliq natijani havola orqali ko'rasiz."],ru:["Разработка","Каждые 2–3 дня — промежуточный результат по ссылке."]},
+    {uz:["Ishga tushirish","Joylayman, o'rgataman, 14 kun bepul yordam."],ru:["Запуск","Размещаю, обучаю, 14 дней бесплатной поддержки."]}
+  ];
+  const T1 = ["AI AGENTLAR","3D SAYTLAR","BITRIX24","1C","TELEGRAM BOT","AVTOMATLASHTIRISH"];
+  const T2 = ["PYTHON","THREE.JS","CLAUDE API","FASTAPI","LLM","WEB SPEECH","MEDIAPIPE"];
+
+  const $ = id => document.getElementById(id);
+  const root = document.documentElement;
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const bi = (u, r) => `<span lang="uz">${esc(u)}</span><span lang="ru">${esc(r)}</span>`;
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  $("tape1").innerHTML = [...T1, ...T1, ...T1].map(t => `<span>${esc(t)} ✦</span>`).join("");
+  $("tape2").innerHTML = [...T2, ...T2, ...T2].map(t => `<span>${esc(t)} ◆</span>`).join("");
+  $("yr").textContent = new Date().getFullYear();
+
+  // ---- works: cinematic slides ----
+  const N = WORKS.length, pad = n => String(n).padStart(2, "0");
+  const FLOWCAP = {uz:["1C → Python → Google Drive: avtomatik oqim"], ru:["1С → Python → Google Drive: автоматический поток"]};
+  $("slides").innerHTML = WORKS.map((w, i) => {
+    const imgs = w.imgs || [];
+    const screen = w.flow
+      ? `<div class="screen"><div class="flowv"><div class="flow"><div>1C<small>${bi("ma'lumot","данные")}</small></div><div>PYTHON<small>${bi("eksport","выгрузка")}</small></div><div>DRIVE<small>${bi("analitika","аналитика")}</small></div></div></div><span class="scan"></span></div>`
+      : `<button class="screen" type="button" data-i="${i}" aria-label="${esc(w.name)}">${imgs.map((s, j) => `<img src="${esc(s)}" alt="" ${j ? 'loading="lazy"' : ""} class="${j ? "" : "cur"}">`).join("")}<span class="scan"></span></button>`;
+    return `<article class="slide" data-k="${i}">
+      <div class="bignum" aria-hidden="true">${pad(i + 1)}</div>
+      <div class="s-txt">
+        <span class="kind"><b>${pad(i + 1)}</b>${bi(w.kind.uz.toUpperCase(), w.kind.ru.toUpperCase())}</span>
+        <h3 class="scr">${esc(w.name)}</h3>
+        <p>${bi(w.uz, w.ru)}</p>
+        <div class="chips">${w.t.map(t => `<span>${esc(t)}</span>`).join("")}</div>
+        <div class="s-act"><button class="btn r" type="button" data-i="${i}">${bi("Batafsil ko'rish","Подробнее")} →</button>${w.link ? `<a class="btn b" href="${esc(w.link)}" target="_blank" rel="noopener">${bi("Jonli demo","Живое демо")} ↗</a>` : ""}</div>
+      </div>
+      <div class="mon"><div class="mon-in">
+        <div class="mon-bar"><i></i><i></i><i></i>${esc(w.name.toUpperCase())}<span>${imgs.length ? `${imgs.length} ${bi("EKRAN","ЭКР.")}` : "LIVE"}</span></div>
+        ${screen}
+        <div class="mon-foot"><span class="capt"></span><span class="pips">${imgs.length > 1 ? imgs.map((_, j) => `<i class="${j ? "" : "on"}"></i>`).join("") : ""}</span></div>
+      </div></div>
+    </article>`;
+  }).join("");
+  const slideEls = [...document.querySelectorAll(".slide")];
+  const shotIdx = WORKS.map(() => 0);
+  const setCap = i => {
+    const w = WORKS[i], c = w.cap || FLOWCAP, j = w.cap ? shotIdx[i] : 0;
+    slideEls[i].querySelector(".capt").innerHTML = "▸ " + bi(c.uz[j], c.ru[j]);
+  };
+  WORKS.forEach((_, i) => setCap(i));
+  const nextShot = i => {
+    const w = WORKS[i]; if (!w.imgs || w.imgs.length < 2) return;
+    shotIdx[i] = (shotIdx[i] + 1) % w.imgs.length;
+    slideEls[i].querySelectorAll(".screen img").forEach((im, j) => im.classList.toggle("cur", j === shotIdx[i]));
+    slideEls[i].querySelectorAll(".pips i").forEach((p, j) => p.classList.toggle("on", j === shotIdx[i]));
+    setCap(i);
+  };
+  const seenSlides = new Set();
+  const sio = new IntersectionObserver(es => es.forEach(e => { const k = +e.target.dataset.k; e.isIntersecting ? seenSlides.add(k) : seenSlides.delete(k); }), {threshold:.35});
+  slideEls.forEach(s => sio.observe(s));
+  if (!reduce) setInterval(() => {
+    if (root.classList.contains("pin")) { if (active >= 0 && seenSlides.has(active)) nextShot(active); }
+    else seenSlides.forEach(nextShot);
+  }, 2800);
+  $("rail").innerHTML = WORKS.map((w, i) => `<button type="button" data-r="${i}"><b>${pad(i + 1)}</b>${esc(w.name)}</button>`).join("");
+
+  // ---- text scramble ----
+  const GL = "!<>-_\\/[]{}=+*^?#ABCDEFXZ0123456789";
+  const scramble = el => {
+    if (reduce || el._s || !el.offsetParent) return;
+    const txt = el.dataset.t || (el.dataset.t = el.textContent);
+    el._s = 1; let f = 0; const tot = 24;
+    const run = () => {
+      f++;
+      el.textContent = [...txt].map((c, i) => c === " " || f / tot > i / txt.length ? c : GL[Math.random() * GL.length | 0]).join("");
+      if (f < tot) setTimeout(run, 32); else { el.textContent = txt; el._s = 0; }
+    };
+    run();
+  };
+  const scrIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) scramble(e.target); }), {threshold:.6});
+  document.querySelectorAll(".hd .scr, .slide h3.scr").forEach(el => scrIO.observe(el));
+  let active = -1;
+
+  // ---- lightbox ----
+  const dlg = $("dlg");
+  let cur = 0, k = 0;
+  const showShot = () => {
+    const w = WORKS[cur];
+    if (!w.imgs) { $("lb-big").closest(".lb-img").hidden = true; $("lb-th").innerHTML = ""; return; }
+    $("lb-big").closest(".lb-img").hidden = false;
+    $("lb-big").src = w.imgs[k];
+    $("lb-big").alt = w.cap ? (root.dataset.lang === "ru" ? w.cap.ru[k] : w.cap.uz[k]) : w.name;
+    $("lb-prev").parentElement.hidden = w.imgs.length < 2;
+    $("lb-th").innerHTML = w.imgs.length > 1 ? w.imgs.map((s, j) => `<button type="button" data-k="${j}" aria-pressed="${j === k}" aria-label="${j + 1}"><img src="${esc(s)}" alt=""></button>`).join("") : "";
+  };
+  const open = i => {
+    cur = i; k = 0;
+    const w = WORKS[i];
+    $("lb-txt").innerHTML = `<span class="kind">${bi(w.kind.uz.toUpperCase(), w.kind.ru.toUpperCase())}</span><h3>${esc(w.name)}</h3><p>${bi(w.uz, w.ru)}</p>
+      ${w.cap ? `<p style="color:var(--cyan);font-size:14px" id="lb-cap"></p>` : ""}
+      <ul>${w.f.uz.map((s, j) => `<li>${bi(s, w.f.ru[j])}</li>`).join("")}</ul>
+      <div class="chips">${w.t.map(t => `<span>${esc(t)}</span>`).join("")}</div>
+      ${w.link ? `<a class="btn r" href="${esc(w.link)}" target="_blank" rel="noopener">${bi("Jonli demoni ochish","Открыть живое демо")} ↗</a>` : ""}`;
+    showShot(); cap();
+    dlg.showModal();
+  };
+  const cap = () => { const c = $("lb-cap"), w = WORKS[cur]; if (c && w.cap) c.innerHTML = "▸ " + bi(w.cap.uz[k], w.cap.ru[k]); };
+  const step = d => { const n = WORKS[cur].imgs?.length || 0; if (n < 2) return; k = (k + d + n) % n; showShot(); cap(); };
+  $("slides").addEventListener("click", e => { const b = e.target.closest("[data-i]"); if (b) open(+b.dataset.i); });
+  $("lb-th").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; k = +b.dataset.k; showShot(); cap(); });
+  $("lb-prev").onclick = () => step(-1);
+  $("lb-next").onclick = () => step(1);
+  $("dlg-x").onclick = () => dlg.close();
+  dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener("keydown", e => { if (e.key === "ArrowLeft") step(-1); if (e.key === "ArrowRight") step(1); });
+
+  // ---- services / steps ----
+  const PV = ["img/ba-chat.jpg","img/yama-3d.jpg","img/mex-hero.jpg","img/ba-reports.jpg","img/jarvis-agents.jpg","img/jarvis-main.jpg"];
+  $("svc").innerHTML = SVC.map((s, i) => `<a class="sv" href="#aloqa" data-pv="${i}"><span class="n">${pad(i + 1)}</span><div><h3>${bi(s.uz[0], s.ru[0])}</h3><p>${bi(s.uz[1], s.ru[1])}</p></div><span class="dur">${bi(s.d.uz, s.d.ru)}</span><span class="arr" aria-hidden="true">→</span></a>`).join("") +
+    `<a class="sv own" href="#aloqa" data-pv="5"><span class="n">+</span><div><h3>${bi("Boshqa vazifa?","Другая задача?")}</h3><p>${bi("Ro'yxatda yo'q bo'lsa ham yozing: avtomatlashtirish mumkin bo'lgan ishni birga topamiz.","Нет в списке? Напишите — вместе найдём, что можно автоматизировать.")}</p></div><span class="dur">${bi("Yozing","Напишите")}</span><span class="arr" aria-hidden="true">→</span></a>`;
+  $("pv").innerHTML = PV.map(s => `<img src="${s}" alt="" loading="lazy" style="opacity:0">`).join("");
+  $("steps").innerHTML = `<i class="fill" aria-hidden="true"></i>` + STEPS.map((s, i) => `<div class="st"><span class="num" aria-hidden="true">${pad(i + 1)}</span><span class="node" aria-hidden="true"></span><small>STEP ${pad(i + 1)}</small><h3>${bi(s.uz[0], s.ru[0])}</h3><p>${bi(s.uz[1], s.ru[1])}</p></div>`).join("");
+
+  // ---- kinetic stack rows ----
+  const KW = [["PYTHON","THREE.JS","CLAUDE API","FASTAPI","WEBGL"],["BITRIX24","1C","TELEGRAM","GOOGLE API","REST"],["AI AGENTS","3D WEB","VOICE UI","AUTOMATION","LLM"]];
+  KW.forEach((ws, r) => { $("k" + (r + 1)).innerHTML = [...ws, ...ws, ...ws, ...ws].map((w, i) => `<span class="${i % 5 === r + 1 ? (r === 1 ? "b" : "r") : ""}">${esc(w)}</span><em>✦</em>`).join(""); });
+  const kRows = [1, 2, 3].map(r => $("k" + r)), kX = [0, -300, -150];
+  let kVel = 0, kLastY = scrollY, kOn = false;
+  const kLoop = () => {
+    kVel = kVel * .92 + (scrollY - kLastY) * .08; kLastY = scrollY;
+    kRows.forEach((el, r) => {
+      const half = el.scrollWidth / 2, dir = r === 1 ? -1 : 1;
+      kX[r] -= dir * (0.6 + Math.min(Math.abs(kVel), 60) * 0.25);
+      if (kX[r] < -half) kX[r] += half; if (kX[r] > 0) kX[r] -= half;
+      el.style.transform = `translateX(${kX[r]}px) skewX(${Math.max(-14, Math.min(14, -kVel * .35))}deg)`;
+    });
+    if (kOn) requestAnimationFrame(kLoop);
+  };
+  if (!reduce) new IntersectionObserver(es => { const v = es[0].isIntersecting; if (v && !kOn) { kOn = true; kLastY = scrollY; requestAnimationFrame(kLoop); } kOn = v; }).observe(document.querySelector(".kin"));
+
+  // ---- language + clock ----
+  const tick = () => {
+    const t = new Date().toLocaleTimeString("ru-RU", {hour:"2-digit", minute:"2-digit", timeZone:"Asia/Tashkent"});
+    const h = +t.slice(0, 2), on = h >= 9 && h < 22, ru = root.dataset.lang === "ru";
+    $("clock").textContent = (ru ? "ТАШКЕНТ " : "TOSHKENT ") + t + " · " + (on ? (ru ? "НА СВЯЗИ" : "ALOQADAMAN") : (ru ? "ОТВЕЧУ УТРОМ" : "ERTALAB JAVOB BERAMAN"));
+  };
+  const setLang = l => {
+    root.dataset.lang = l; root.lang = l;
+    $("l-uz").setAttribute("aria-pressed", l === "uz");
+    $("l-ru").setAttribute("aria-pressed", l === "ru");
+    try { localStorage.setItem("pf-lang", l); } catch (e) {}
+    tick(); if (dlg.open) { showShot(); cap(); }
+  };
+  $("l-uz").onclick = () => setLang("uz");
+  $("l-ru").onclick = () => setLang("ru");
+  setInterval(tick, 30000);
+  let saved = "uz"; try { saved = localStorage.getItem("pf-lang") || "uz"; } catch (e) {}
+  setLang(saved === "ru" ? "ru" : "uz");
+
+  $("copy").onclick = async () => {
+    try { await navigator.clipboard.writeText("+998999212079"); } catch (e) {}
+    const l = $("copy-l"), old = l.innerHTML;
+    l.innerHTML = bi("NUSXALANDI ✓", "СКОПИРОВАНО ✓");
+    setTimeout(() => l.innerHTML = old, 1800);
+  };
+
+  // ---- split name into letters ----
+  document.querySelectorAll(".split").forEach(el => {
+    el.innerHTML = [...el.textContent].map((c, i) => `<span class="ch" style="--d:${i}">${esc(c)}</span>`).join("");
+  });
+
+  // ---- preloader ----
+  const pre = $("pre");
+  const LOG = ["> INIT NEURAL CORE", "> LOADING J.A.R.V.I.S", "> SYNC BITRIX24 · 1C", "> RENDER 3D ENGINE", "> ACCESS GRANTED"];
+  const finish = () => { root.classList.add("ready"); pre.classList.add("out"); setTimeout(() => pre.remove(), 1100); };
+  let seen = false; try { seen = !!sessionStorage.getItem("pf-seen"); } catch (e) {}
+  if (reduce || seen) { pre.remove(); root.classList.add("ready"); }
+  else {
+    try { sessionStorage.setItem("pf-seen", "1"); } catch (e) {}
+    const t0 = performance.now(), D = 1700;
+    const run = now => {
+      const p = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - p, 3);
+      $("prenum").textContent = Math.round(e * 100);
+      $("prebar").style.width = (e * 100) + "%";
+      $("prelog").innerHTML = LOG.slice(0, Math.ceil(e * LOG.length) || 1).map(s => `<div>${s}</div>`).join("");
+      p < 1 ? requestAnimationFrame(run) : setTimeout(finish, 250);
+    };
+    requestAnimationFrame(run);
+  }
+
+  // ---- Jarvis speech bubble ----
+  const SAY = {
+    uz: ["Salom! Men Jarvis — Paxlavonjon yaratgan ovozli yordamchiman.", "Bitrix24'da vazifa qo'yaman, 1C hisobotlarini tayyorlayman.", "Sizning biznesingiz uchun ham shunday agent qura olamiz.", "Pastga aylantiring — ishlarni ko'rsataman."],
+    ru: ["Привет! Я Джарвис — голосовой ассистент, созданный Пахлавонжоном.", "Ставлю задачи в Bitrix24, готовлю отчёты из 1С.", "Такого же агента можем построить и для вашего бизнеса.", "Прокрутите вниз — покажу работы."]
+  };
+  const L = () => root.dataset.lang === "ru" ? "ru" : "uz";
+  let si = 0, sc = 0, sdel = false, override = null, sayT = 0;
+  const setTalk = v => { if (window.Holo) window.Holo.talk = v; talking = v; };
+  let talking = false;
+  const typeSay = () => {
+    clearTimeout(sayT);
+    const lines = SAY[L()], s = override || lines[si % lines.length];
+    if (reduce) { $("say").textContent = s; if (override) override = null; else si++; sayT = setTimeout(typeSay, 4000); return; }
+    if (!sdel) { sc++; setTalk(true); if (sc >= s.length) { sdel = true; setTalk(false); $("say").textContent = s; sayT = setTimeout(typeSay, override ? 3200 : 2400); return; } }
+    else { sc -= 3; if (sc <= 0) { sc = 0; sdel = false; if (override) override = null; else si++; } }
+    $("say").textContent = s.slice(0, sc);
+    sayT = setTimeout(typeSay, sdel ? 14 : 34);
+  };
+  const sayNow = s => { override = s; sc = 0; sdel = false; typeSay(); };
+  sayT = setTimeout(typeSay, reduce ? 0 : 1600);
+  [$("l-uz"), $("l-ru")].forEach(b => b.addEventListener("click", () => { sc = 0; sdel = false; }));
+  // voice wave in the bubble (moves while Jarvis "speaks")
+  { const bars = [...$("wave").children];
+    const wv = () => { bars.forEach((b, i) => b.style.height = talking ? (25 + Math.random() * 75) + "%" : (18 + 8 * Math.sin(Date.now() / 400 + i)) + "%"); setTimeout(wv, 90); };
+    if (!reduce) wv(); }
+
+  // ---- live 3D hologram (Jarvis model) ----
+  const ACT_SAY = {
+    dance: { uz: "Musiqa! Bir oz raqs tushaman 💃", ru: "Музыка! Немного потанцую 💃" },
+    spell: { uz: "Hozir sehr ko'rsataman — avtomatlashtirish shunday ishlaydi ✨", ru: "Сейчас покажу магию — так работает автоматизация ✨" },
+    hello: { uz: "Salom! Loyihangiz bormi? Pastda yozing 👋", ru: "Привет! Есть проект? Напишите внизу 👋" },
+    summon: { uz: "Meni chaqirdingizmi? Men shu yerdaman!", ru: "Вы меня звали? Я здесь!" },
+  };
+  const doAct = a => {
+    if (window.Holo && window.Holo.ready) window.Holo.act(a);
+    document.querySelectorAll("#hcmd button").forEach(b => b.classList.toggle("act", b.dataset.act === a));
+    setTimeout(() => document.querySelectorAll("#hcmd button").forEach(b => b.classList.remove("act")), 2500);
+    sayNow(ACT_SAY[a][L()]);
+  };
+  const gl = (() => { try { const c = document.createElement("canvas"); return !!(c.getContext("webgl2") || c.getContext("webgl")); } catch { return false; } })();
+  if (gl && !reduce) {
+    document.addEventListener("holo-ready", () => { $("face").classList.add("live"); $("hcmd").classList.add("on"); }, { once: true });
+    import("./holo/holo.js").catch(() => {});
+    $("hcmd").addEventListener("click", e => { const b = e.target.closest("button"); if (b) doAct(b.dataset.act); });
+    $("holo").addEventListener("click", () => doAct(["dance", "spell", "hello"][Math.floor(Math.random() * 3)]));
+  }
+
+  // ---- floating Jarvis guide: comments on the section you're reading ----
+  const GUIDE = {
+    ishlar: { uz: "Bu — haqiqiy loyihalar. Rasmni bosing, kattalashadi.", ru: "Это реальные проекты. Нажмите на экран — увеличится." },
+    stats: { uz: "Bu raqamlar real tizimlardan olingan.", ru: "Эти цифры — из реальных систем." },
+    xizmat: { uz: "Qaysi xizmat kerak? Ustiga olib boring — ko'rsataman.", ru: "Какая услуга нужна? Наведите — покажу." },
+    jarayon: { uz: "Ish 5 qadamda: suhbatdan to ishga tushirishgacha.", ru: "Работа в 5 шагов: от разговора до запуска." },
+    aloqa: { uz: "Telegramga yozing — odatda bir soat ichida javob beraman.", ru: "Пишите в Telegram — обычно отвечаю в течение часа." },
+  };
+  const dock = document.createElement("button");
+  dock.type = "button"; dock.className = "jdock"; dock.setAttribute("aria-label", "Jarvis");
+  dock.innerHTML = '<i class="orbj"></i><div><small>JARVIS · GUIDE</small><span id="jtxt"></span></div>';
+  document.body.appendChild(dock);
+  const flash = document.createElement("div"); flash.className = "summon"; document.body.appendChild(flash);
+  let gKey = "", gType = 0;
+  const guideSay = k => {
+    if (!GUIDE[k] || k === gKey) return; gKey = k;
+    const s = GUIDE[k][L()], el = $("jtxt"); clearInterval(gType);
+    if (reduce) { el.textContent = s; return; }
+    let n = 0; gType = setInterval(() => { el.textContent = s.slice(0, ++n); if (n >= s.length) clearInterval(gType); }, 22);
+  };
+  const statsSec = document.querySelector("section.stats"); if (statsSec && !statsSec.id) statsSec.dataset.g = "stats";
+  const gio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) guideSay(e.target.id || e.target.dataset.g); }), { rootMargin: "-45% 0px -45% 0px" });
+  ["ishlar", "xizmat", "jarayon", "aloqa"].forEach(id => $(id) && gio.observe($(id))); if (statsSec) gio.observe(statsSec);
+  addEventListener("scroll", () => dock.classList.toggle("on", scrollY > innerHeight * .8), { passive: true });
+  [$("l-uz"), $("l-ru")].forEach(b => b.addEventListener("click", () => { const k = gKey; gKey = ""; guideSay(k); }));
+  const summon = () => {
+    flash.classList.remove("go"); void flash.offsetWidth; flash.classList.add("go");
+    scrollTo({ top: 0, behavior: reduce ? "instant" : "smooth" });
+    setTimeout(() => { if (window.Holo && window.Holo.ready) window.Holo.act("dance"); sayNow(ACT_SAY.summon[L()]); }, 700);
+  };
+  dock.addEventListener("click", summon);
+  // easter egg: type "jarvis" anywhere
+  let kb = "";
+  addEventListener("keydown", e => { if (e.target.closest && e.target.closest("input,textarea")) return; kb = (kb + (e.key || "")).slice(-6).toLowerCase(); if (kb === "jarvis") { kb = ""; summon(); } });
+
+  // ---- custom cursor, magnetic buttons, tilt ----
+  const fine = matchMedia("(hover:hover) and (pointer:fine)").matches;
+  if (fine && !reduce) {
+    root.classList.add("cur-on");
+    const c = $("cur"), d = $("cdot");
+    let mx = innerWidth / 2, my = innerHeight / 2, cx = mx, cy = my;
+    addEventListener("pointermove", e => { mx = e.clientX; my = e.clientY; d.style.transform = `translate(${mx}px,${my}px)`; }, {passive:true});
+    const loop = () => { cx += (mx - cx) * .18; cy += (my - cy) * .18; c.style.transform = `translate(${cx}px,${cy}px)`; requestAnimationFrame(loop); };
+    loop();
+    const pv = $("pv"), pvImgs = [...pv.children];
+    let px = mx, py = my;
+    const pvLoop = () => { px += (mx - px) * .12; py += (my - py) * .12; pv.style.left = px + "px"; pv.style.top = py + "px"; requestAnimationFrame(pvLoop); };
+    pvLoop();
+    document.addEventListener("pointerover", e => {
+      const shot = e.target.closest("button.screen"), sv = e.target.closest(".sv"), hov = e.target.closest("a,button");
+      c.classList.toggle("big", !!shot || !!sv); c.classList.toggle("hov", !shot && !sv && !!hov);
+      $("curl").textContent = shot ? (root.dataset.lang === "ru" ? "ОТКРЫТЬ" : "OCHISH") : sv ? (root.dataset.lang === "ru" ? "ПИСАТЬ" : "YOZISH") : "";
+      pv.classList.toggle("on", !!sv);
+      if (sv) pvImgs.forEach((im, j) => im.style.opacity = j === +sv.dataset.pv ? 1 : 0);
+    });
+    document.addEventListener("pointerleave", () => c.style.opacity = 0);
+    document.addEventListener("pointerenter", () => c.style.opacity = 1);
+    // magnetic
+    document.querySelectorAll(".btn, .lang button, .logo").forEach(b => {
+      b.addEventListener("pointermove", e => {
+        const r = b.getBoundingClientRect();
+        b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .25}px,${(e.clientY - r.top - r.height / 2) * .35}px)`;
+      });
+      b.addEventListener("pointerleave", () => b.style.transform = "");
+    });
+    // monitor tilt + glare
+    $("slides").addEventListener("pointermove", e => {
+      const t = e.target.closest(".mon"); if (!t) return;
+      const r = t.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      t.style.setProperty("--ry", ((x - .5) * 8).toFixed(2) + "deg");
+      t.style.setProperty("--rx", ((.5 - y) * 6).toFixed(2) + "deg");
+      t.style.setProperty("--mx", (x * 100) + "%"); t.style.setProperty("--my", (y * 100) + "%");
+    });
+    $("slides").addEventListener("pointerout", e => {
+      const t = e.target.closest(".mon"); if (t && !t.contains(e.relatedTarget)) { t.style.removeProperty("--rx"); t.style.removeProperty("--ry"); }
+    });
+    // portal follows mouse in 3D
+    const tilt = $("tilt");
+    addEventListener("pointermove", e => {
+      if (scrollY > innerHeight) return;
+      const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
+      tilt.style.transform = `rotateY(${x * 16}deg) rotateX(${-y * 12}deg)`;
+    }, {passive:true});
+  }
+
+  // ---- scroll: reveal, progress, dots, horizontal works ----
+  document.querySelectorAll(".sv, #xizmat .hd, #jarayon .hd, .reel-intro .hd, .contact .in>*").forEach(e => e.classList.add("reveal"));
+  const SECS = [["top","Start","Старт"],["ishlar","Ishlar","Работы"],["xizmat","Xizmatlar","Услуги"],["jarayon","Jarayon","Процесс"],["aloqa","Aloqa","Контакты"]];
+  $("dots").innerHTML = SECS.map(([id, u, r]) => `<a href="#${id}" data-s="${id}">${bi(u.toUpperCase(), r.toUpperCase())}<i></i></a>`).join("");
+  const reel = $("ishlar"), tl = $("steps"), stEls = [...tl.querySelectorAll(".st")];
+  const wantPin = () => innerWidth > 1000 && innerHeight > 560 && !reduce;
+  const STEP = () => innerHeight * .9;
+  const setActive = i => {
+    if (i === active) return;
+    active = i;
+    slideEls.forEach((s, j) => { s.style.zIndex = j; s.classList.toggle("shown", j <= i); s.classList.toggle("on", j === i); });
+    document.querySelectorAll("#rail button").forEach((b, j) => b.classList.toggle("on", j === i));
+    $("cnum").textContent = pad(i + 1);
+    setTimeout(() => scramble(slideEls[i].querySelector("h3")), 250);
+  };
+  const layout = () => {
+    const p = wantPin();
+    root.classList.toggle("pin", p);
+    reel.style.height = p ? (innerHeight + STEP() * (N - 1) + innerHeight * .25) + "px" : "";
+    if (!p) slideEls.forEach(s => { s.style.zIndex = ""; });
+    active = -1; onScroll();
+  };
+  const onScroll = () => {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    $("prog").style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
+    if (root.classList.contains("pin")) {
+      const top = -reel.getBoundingClientRect().top;
+      setActive(Math.max(0, Math.min(N - 1, Math.round(top / STEP()))));
+      $("cbar").style.setProperty("--p", Math.max(0, Math.min(1, top / (STEP() * (N - 1)))).toFixed(4));
+    }
+    // timeline
+    const r = tl.getBoundingClientRect(), line = innerHeight * .62;
+    tl.style.setProperty("--t", reduce ? 1 : Math.max(0, Math.min(1, (line - r.top) / r.height)).toFixed(4));
+    stEls.forEach(s => s.classList.toggle("lit", reduce || s.getBoundingClientRect().top < line));
+    let on = SECS[0][0];
+    for (const [id] of SECS) { const el = $(id); if (el && el.getBoundingClientRect().top < innerHeight * 0.45) on = id; }
+    document.querySelectorAll("#dots a").forEach(a => a.classList.toggle("on", a.dataset.s === on));
+  };
+  $("rail").addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    scrollTo({top: reel.getBoundingClientRect().top + scrollY + (+b.dataset.r) * STEP() + 2, behavior: reduce ? "auto" : "smooth"});
+  });
+  addEventListener("scroll", onScroll, {passive:true});
+  addEventListener("resize", layout);
+  document.fonts?.ready.then(layout);
+  layout();
+
+  // ---- inertial smooth scroll (mouse wheel only) ----
+  if (fine && !reduce) {
+    let tgt = scrollY, curY = scrollY, run = false, last = 0;
+    const maxS = () => document.documentElement.scrollHeight - innerHeight;
+    const sm = now => {
+      const dt = Math.min(100, last ? now - last : 16.7); last = now;
+      curY += (tgt - curY) * (1 - Math.pow(.89, dt / 16.7));
+      if (Math.abs(tgt - curY) < .5) { curY = tgt; run = false; }
+      scrollTo({top: curY, behavior: "instant"});
+      if (run) requestAnimationFrame(sm);
+    };
+    addEventListener("wheel", e => {
+      if (e.ctrlKey || dlg.open || e.target.closest?.("dialog")) return;
+      e.preventDefault();
+      if (!run) tgt = curY = scrollY;
+      tgt = Math.max(0, Math.min(maxS(), tgt + e.deltaY * (e.deltaMode === 1 ? 40 : 1)));
+      if (!run) { run = true; last = 0; requestAnimationFrame(sm); }
+    }, {passive:false});
+  }
+
+  // ---- counters ----
+  const cio = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return; cio.unobserve(e.target);
+    const el = e.target, to = +el.dataset.to, t0 = performance.now(), D = reduce ? 1 : 1800;
+    const f = n => n.toLocaleString("ru-RU").replace(/ /g, " ");
+    const run = now => { const p = Math.min(1, (now - t0) / D), v = Math.round(to * (1 - Math.pow(1 - p, 4))); el.textContent = f(v); if (p < 1) requestAnimationFrame(run); };
+    requestAnimationFrame(run);
+  }), {threshold:.6});
+  document.querySelectorAll("[data-to]").forEach(el => cio.observe(el));
+
+  // ---- contact marquee + back to top ----
+  $("cm").innerHTML = Array(4).fill(`<span>${bi("GAPLASHAMIZ","ОБСУДИМ")}</span><em>✦</em><span class="f">${bi("LOYIHANGIZ","ВАШ ПРОЕКТ")}</span><em>✦</em>`).join("");
+  $("totop").onclick = () => scrollTo({top:0, behavior: reduce ? "auto" : "smooth"});
+
+  // ---- cursor glow ----
+  const glow = $("glow");
+  addEventListener("pointermove", e => { glow.style.transform = `translate(${e.clientX}px,${e.clientY}px)`; }, {passive:true});
+
+  // ---- neon synthwave grid ----
+  const cv = $("grid"), cx = cv.getContext("2d");
+  let W = 0, H = 0, off = 0, raf = 0, vis = true;
+  const size = () => {
+    const r = cv.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2);
+    W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; cx.setTransform(d, 0, 0, d, 0, 0); draw();
+  };
+  const draw = () => {
+    cx.clearRect(0, 0, W, H);
+    const hz = H * 0.6, vx = W * 0.5;
+    const sun = cx.createRadialGradient(vx, hz, 0, vx, hz, Math.max(W, H) * 0.55);
+    sun.addColorStop(0, "rgba(255,31,75,0.30)"); sun.addColorStop(0.35, "rgba(31,107,255,0.12)"); sun.addColorStop(1, "rgba(3,3,5,0)");
+    cx.fillStyle = sun; cx.fillRect(0, 0, W, H);
+    cx.strokeStyle = "rgba(255,31,75,0.9)"; cx.lineWidth = 2; cx.shadowColor = "#ff1f4b"; cx.shadowBlur = 16;
+    cx.beginPath(); cx.moveTo(0, hz); cx.lineTo(W, hz); cx.stroke();
+    cx.shadowBlur = 0; cx.lineWidth = 1;
+    for (let i = -18; i <= 18; i++) {
+      const g = cx.createLinearGradient(0, hz, 0, H);
+      g.addColorStop(0, "rgba(34,211,255,0)"); g.addColorStop(1, "rgba(34,211,255,0.55)");
+      cx.strokeStyle = g; cx.beginPath(); cx.moveTo(vx + i * 8, hz); cx.lineTo(vx + i * W * 0.14, H); cx.stroke();
+    }
+    for (let j = 0; j < 16; j++) {
+      const p = ((j + off) / 16) ** 2.3, y = hz + (H - hz) * p;
+      cx.strokeStyle = `rgba(31,107,255,${0.1 + p * 0.7})`;
+      cx.beginPath(); cx.moveTo(0, y); cx.lineTo(W, y); cx.stroke();
+    }
+    const fade = cx.createLinearGradient(0, 0, 0, hz);
+    fade.addColorStop(0, "rgba(3,3,5,1)"); fade.addColorStop(1, "rgba(3,3,5,0)");
+    cx.fillStyle = fade; cx.fillRect(0, 0, W, hz);
+  };
+  const loop = () => { off = (off + 0.005) % 1; draw(); raf = vis ? requestAnimationFrame(loop) : 0; };
+  const ro = new ResizeObserver(size); ro.observe(cv);
+  if (!reduce) {
+    const io = new IntersectionObserver(es => { vis = es[0].isIntersecting; if (vis && !raf) raf = requestAnimationFrame(loop); });
+    io.observe(cv);
+  }
+}
+</script>
+</body>
+</html>
